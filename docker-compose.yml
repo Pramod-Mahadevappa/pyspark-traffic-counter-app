@@ -1,0 +1,10 @@
+version: "3.8"
+services:
+  pyspark-app:
+    build: .
+    container_name: pyspark-traffic-counter-app
+    volumes:
+      - .:/app:cached
+    environment:
+      - INPUT_PATH=/app/data/sample.csv
+    command: []

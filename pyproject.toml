@@ -1,0 +1,5 @@
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+lint.select = ["E", "F", "I"]  # error, formatting, import rules
+lint.ignore = ["E501"]         # example: ignore line length
